@@ -111,34 +111,6 @@ Other Tools & Libraries
 
 ⸻
 
-🏗️ Project Architecture
-
-Donation-Charity-Management-Portal/
-│
-├── frontend/
-│   ├── src/
-│   ├── public/
-│   ├── angular.json
-│   ├── package.json
-│   └── ...
-│
-├── backend/
-│   ├── src/
-│   ├── routes/
-│   ├── controllers/
-│   ├── models/
-│   ├── middleware/
-│   ├── uploads/
-│   ├── package.json
-│   └── ...
-│
-├── README.md
-└── .gitignore
-
-The exact folder structure may vary depending on the current implementation of the project.
-
-⸻
-
 ▶️ How to Run the Project
 
 1️⃣ Clone the Repository
