@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 🎯 Donation & Charity Management Portal
 
 A full-stack web application that connects donors with verified NGOs to manage and track donations such as food, funds, and clothes.
@@ -181,3 +182,6 @@ This project is developed for academic and learning purposes.
 ⭐ Conclusion
 
 The Donation & Charity Management Portal demonstrates full-stack development skills, structured architecture, and real-world application workflows, making it suitable for academic evaluation and portfolio presentation.
+=======
+# donation-charity-management-portal
+>>>>>>> cd63e1b0154e86cda2f736a7938304903898f906
